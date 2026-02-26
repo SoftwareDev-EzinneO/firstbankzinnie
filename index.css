@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-image: url(assets/background.jpg);
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.logo {
+    margin: 0.1px;
+}
+.container {
+    width: 700px;
+    background-color: url(assets/background.jpg);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #021830;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #020827;
+}
+.container p {
+    text-align: center;
+    margin-top: 15px;
+}
+.container p a {
+    color: #021830;
+    text-decoration: none;
+}
+.container p a:hover {
+    text-decoration: underline;
+}
+.form-group input:focus {
+    border-color: #021830;
+    outline: none;
+}
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.contact {
+    text-align: center;
+    margin-top: 20px;
+}
+.contact p {
+    color: #021830;
+}
+.contact p a {
+    color: #f1f3f5;
+    text-decoration: none;
+}
+.contact p a:hover {
+    text-decoration: underline;
+}
+.header h1 {
+    color: #edeff2;
+}
+.input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #0707eb;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #021830;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.container2 {
+    width: 400px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+.container2 p {
+    text-align: center;
+    margin-top: 15px;
+}
+.class contact p {
+    text-align: center;
+    margin-top: 20px;
+}
+.contact p {
+    color: #d8e0ea;
+}
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #e0e8eb;
+}
+.container2 p {
+    text-align: center;
+    margin-top: 15px;
+    color: #021830;
+}
+.logins {
+    width: 100%;
+    padding: 10px;
+    background-color: #f1f4f7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.form action {
+    width: 100%;
+    padding: 10px;
+    background-color: #021830;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.container h1 {
+    color: #c7c007;
+    text-align: center;
+}
+.container h2 {
+    color: #c7c007;
+}
+
+.img {
+    width: 100px;
+    height: 100px;
+    text-align: center;
+}
+.button submit {
+    width: 100%;
+    padding: 10px;
+    background-color: #021830;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.class contains {
+    width: 100%;
+    padding: 10px;
+    background-color: #021830;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: right;
+    text-emphasis: none;
+    text-transform: capitalize;
+
+}
